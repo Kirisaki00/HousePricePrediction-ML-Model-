@@ -1,160 +1,117 @@
-🏠 House Price Prediction Using Machine Learning
+# 🏠 House Price Prediction Using Machine Learning
 
-This project implements a machine learning regression model to predict house prices based on demographic, geographic, and housing-related features. It demonstrates data exploration, normalization, outlier analysis, model training, and persistence.
+## 📌 Overview
+This project implements a **machine learning regression model** to predict house prices based on demographic, geographic, and housing-related features.  
 
-📌 Project Overview
+It demonstrates a complete workflow including:
+- Exploratory Data Analysis (EDA)  
+- Feature normalization  
+- Outlier detection  
+- Model training and persistence  
 
-Accurate house price prediction is essential for real estate analysis and urban planning. This project uses a supervised learning approach to estimate house prices using structured tabular data.
+---
 
-Highlights:
+## 🎯 Objective
+To accurately estimate house prices using structured data and regression techniques, enabling better insights for real estate analysis.
 
-Exploratory Data Analysis (EDA) with boxplots
+---
 
-Feature normalization
+## 📊 Dataset Description
+The dataset contains housing and demographic features commonly used in price prediction models.
 
-Outlier detection and visualization
+### 🔹 Features
+- MedInc (Median Income)  
+- HouseAge  
+- AveRooms  
+- AveBedrms  
+- Population  
+- AveOccup  
+- Latitude  
+- Longitude  
 
-Regression model training
+### 🎯 Target
+- **Price** – Median house value  
 
-Saved trained model for reuse
+---
 
-📂 Project Structure
-HousePricePrediction/
-│
-├── HousePricePrediction.ipynb   # Jupyter Notebook (EDA + Model Training)
-├── dataset.png                  # Boxplot visualization of raw features
-├── x_train_norm.png             # Boxplot after normalization
-├── model.pkl                    # Saved trained regression model
-├── README.md                    # Project documentation
+## 🛠️ Technologies Used
+- Python 🐍  
+- NumPy – Numerical operations  
+- Pandas – Data manipulation  
+- Matplotlib – Visualization  
+- Scikit-learn – Machine learning  
+- Pickle – Model serialization  
+- Jupyter Notebook  
 
-📊 Dataset Description
+---
 
-The dataset contains housing and demographic attributes commonly used in real estate price prediction.
+## 📂 Files Included
+- 📓 **HousePricePrediction.ipynb** – EDA and model training  
+- 🖼️ **dataset.png** – Boxplot of raw features  
+- 🖼️ **x_train_norm.png** – Boxplot after normalization  
+- 💾 **model.pkl** – Saved regression model  
+- 📄 **README.md** – Project documentation  
 
-🔹 Features
+---
 
-MedInc (Median Income)
+## 🔍 Analysis Performed
+- Data loading and inspection  
+- Exploratory Data Analysis (EDA)  
+- Outlier detection and visualization  
+- Feature normalization  
+- Model training and evaluation  
 
-HouseAge
+---
 
-AveRooms
+## 📈 Key Observations
+- Raw data contains skewness and extreme outliers  
+- Feature scaling improves comparability  
+- Normalization enhances model stability  
+- Visualization helps identify distribution patterns  
 
-AveBedrms
+---
 
-Population
+## 🧠 Machine Learning Workflow
+- Data preprocessing  
+- Feature scaling (normalization)  
+- Train-test split  
+- Regression model training  
+- Model evaluation  
+- Model saving for reuse  
 
-AveOccup
+---
 
-Latitude
-
-Longitude
-
-🎯 Target Variable
-
-Price (Median house value)
-
-📈 Exploratory Data Analysis
-🔸 Before Normalization
-
-Significant skewness and extreme outliers
-
-Population feature shows very high variance
-
-Different feature scales affecting model learning
-
-🔸 After Normalization
-
-Features are centered and scaled
-
-Improved comparability across variables
-
-Better suitability for machine learning models
-
-(Visualized using boxplots in dataset.png and x_train_norm.png)
-
-⚙️ Technologies Used
-
-Python
-
-Jupyter Notebook
-
-NumPy
-
-Pandas
-
-Matplotlib
-
-Scikit-learn
-
-Pickle
-
-🧠 Machine Learning Workflow
-
-Load and inspect the dataset
-
-Perform EDA and visualize distributions
-
-Detect and analyze outliers
-
-Normalize features
-
-Split data into training and testing sets
-
-Train a regression model
-
-Evaluate performance
-
-Save the trained model
-
-▶️ How to Run the Project
-1️⃣ Clone the Repository
-git clone https://github.com/Kirisaki00/HousePricePrediction-ML-Model-.git
-cd HousePricePrediction
-
-2️⃣ Install Dependencies
-pip install numpy pandas matplotlib scikit-learn
-
-3️⃣ Run the Notebook
-
-Open HousePricePrediction.ipynb and execute cells in sequence.
-
-💾 Using the Saved Model
-
+## 💾 Model Usage
 The trained model is saved as:
-
 model.pkl
 
+It can be loaded in Python using `pickle` and used to predict house prices on new input data.
 
-Load it using:
+---
 
-import pickle
+## 🎯 Purpose
+This project is built to:
+- Understand regression models  
+- Practice EDA and preprocessing techniques  
+- Work with real-world structured data  
+- Build end-to-end ML workflows  
 
-with open("model.pkl", "rb") as file:
-    model = pickle.load(file)
+---
 
+## 🚀 Future Improvements
+- Implement advanced models (Random Forest, XGBoost)  
+- Perform hyperparameter tuning  
+- Add feature engineering  
+- Deploy as a web application  
+- Visualize evaluation metrics  
 
-Use the model to predict house prices on new, normalized input data.
+---
 
-📈 Results
+## ⚠️ Disclaimer
+This project is for educational purposes only and should not be used for real-world financial decisions.
 
-Model successfully learns price patterns from data
+---
 
-Normalization significantly improves stability
-
-Suitable for academic and learning purposes
-
-🚀 Future Improvements
-
-Try advanced regression models (Random Forest, XGBoost)
-
-Hyperparameter tuning
-
-Feature engineering
-
-Web deployment using Flask or Streamlit
-
-Add evaluation metrics visualizations
-
-🧑‍🎓 Author
-Anupam Singh (Kirisaki)
-Developed as part of a Machine Learning & Data Science project.
+## ✨ Author
+**Anupam Singh (Kirisaki)**  
+Machine Learning & Data Science Student  
